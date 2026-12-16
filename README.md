@@ -62,3 +62,11 @@ ssm-product-management/
 - 本项目主要用于练习 SSM 分层结构和基础 CRUD，未实现登录认证、角色权限、分页、复杂查询等功能。
 - 数据库连接配置使用本地 `jdbc.properties`；公开仓库只提供示例文件。
 - 当前环境未在本次整理过程中完成 Maven 构建或 Tomcat 部署验证。首次运行如遇到依赖或容器兼容问题，需要结合本机 JDK、Tomcat 和 Maven 环境进一步排查。
+
+## 部分展示
+<img width="938" height="586" alt="image" src="https://github.com/user-attachments/assets/326f39b8-d3aa-40d9-9ebb-473045a1289a" />
+<img width="1086" height="503" alt="image" src="https://github.com/user-attachments/assets/8d3a4d5d-b9d1-45ad-99ba-f5e7c70c98ea" />
+<img width="972" height="613" alt="image" src="https://github.com/user-attachments/assets/cf5bc9dc-7275-4e8c-af9c-c1198e8c0e19" />
+
+
+
