@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="cn.edu.ncjs.mapper.ProductMapper">
+
+    <!-- 查询所有商品 -->
+    <select id="findAll" resultType="product">
+        SELECT id, goods_name AS goodsName, price, stock, category, create_time AS createTime
+        FROM product
+    </select>
+
+    <!-- 根据ID查询商品 -->
+    <select id="findById" resultType="product">
+        SELECT id, goods_name AS goodsName, price, stock, category, create_time AS createTime
+        FROM product WHERE id = #{id}
+    </select>
+
+    <!-- 新增商品 -->
+    <insert id="insert">
+        INSERT INTO product(goods_name, price, stock, category, create_time)
+        VALUES(#{goodsName}, #{price}, #{stock}, #{category}, #{createTime})
+    </insert>
+
+    <!-- 修改商品 -->
+    <update id="update">
+        UPDATE product SET
+               goods_name=#{goodsName},
+               price=#{price},
+               stock=#{stock},
+               category=#{category},
+               create_time=#{createTime}
+        WHERE id=#{id}
+    </update>
+
+    <!-- 删除商品 -->
+    <delete id="delete">
+        DELETE FROM product WHERE id=#{id}
+    </delete>
+
+</mapper>
